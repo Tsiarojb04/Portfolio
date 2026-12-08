@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tsiaro RALAMBOMANANA — Développeur Web Full-Stack &amp; Mobile</title>
+<meta name="description" content="Étudiant en L3 SIO Génie Logiciel à Antananarivo, à la recherche d'un stage de 6 mois en développement web / full-stack dès décembre 2026.">
+<meta property="og:title" content="Tsiaro RALAMBOMANANA — Développeur Full-Stack &amp; Mobile"><meta property="og:type" content="website">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<script>let t;try{t=localStorage.theme}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.className='js'</script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#contenu" data-en="Skip to content">Aller au contenu</a>
+<div id="progress" aria-hidden="true"></div>
+<header class="nav">
+<a class="brand" href="#accueil">Tsiaro</a>
+<nav id="menu" aria-label="Navigation"><a href="#profil" data-en="Profile">Profil</a><a href="#competences" data-en="Skills">Compétences</a><a href="#projets" data-en="Projects">Projets</a><a href="#contact">Contact</a></nav>
+<button id="cmd" aria-label="Palette de commandes (Ctrl+K)">⌘K</button>
+<button id="lang" aria-label="Français / English">EN</button>
+<button id="theme" aria-label="Thème clair / sombre">◐</button>
+<button id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu">☰</button>
+</header>
+<main id="contenu">
+<section id="accueil" class="hero">
+<div>
+<p class="badge" data-en="Available for a 6-month internship from December 2026">Disponible pour un stage de 6 mois à partir de décembre 2026</p>
+<h1><span>RALAMBOMANANA</span> Nambiniavo Tsiaro</h1>
+<p class="lead" data-en="Third-year IS student (Software Engineering) — Full-Stack Web &amp; Mobile Developer">Étudiant en 3ème année de Licence SIO (option Génie Logiciel) — Développeur Web Full-Stack &amp; Mobile</p>
+<div class="cta"><a class="btn main" href="#projets" data-en="View my projects">Voir mes projets</a><a class="btn" href="CV_RALAMBOMANANA_Tsiaro.pdf" download data-en="Download my résumé">Télécharger mon CV</a><button class="btn" id="preview" data-en="Preview résumé">Aperçu du CV</button></div>
+</div>
+<figure><div class="ring"><img src="assets/photo.jpg" alt="Portrait de Tsiaro" width="360" height="450"></div><figcaption>L3 SIO, ESMIA Innovation</figcaption></figure>
+</section>
+<section id="profil" class="r">
+<h2 data-en="Profile and education">Profil et formation</h2>
+<p data-en="Software Engineering student looking to strengthen my web and mobile skills. Rigorous and curious, I can help design reliable, complete applications, from backend to interface.">Étudiant en L3 SIO (option Génie Logiciel), souhaitant renforcer ses compétences en développement web et mobile. Rigoureux et curieux, capable de contribuer à la conception et à la fiabilité d'applications complètes, du backend à l'interface.</p>
+<ol class="time">
+<li><details open><summary data-en="2024–2026: Bachelor year 3, IS, Software Engineering">2024–2026 : 3ème année de Licence SIO, option Génie Logiciel</summary><p>ESMIA INNOVATION, Antanimena</p>
+<p data-en="Courses: advanced Java frameworks, Android, web architectures (Django, Laravel, Angular), cryptography, databases.">Modules : frameworks Java avancés, développement Android, architectures web (Django, Laravel, Angular), cryptographie, bases de données.</p>
+<p data-en="Focus: complete web and mobile apps (Java/Spring Boot, Laravel, Django, Node.js, Angular).">Spécialisation : applications web et mobiles complètes (Java/Spring Boot, Laravel, Django, Node.js, Angular).</p>
+<p data-en="Security and deployment: JWT, Spring Security, AES-128, Docker.">Sécurité et déploiement : JWT, Spring Security, chiffrement AES-128, Docker.</p></details></li>
+<li data-en="2024: Baccalauréat">2024 : Baccalauréat</li>
+</ol>
+</section>
+<section id="competences" class="r"><h2 data-en="Skills">Compétences</h2><div class="bento" id="skills"></div></section>
+<section id="projets" class="r"><h2 data-en="Projects">Projets</h2><div id="filters" class="cta"></div><p id="count" aria-live="polite"></p><div class="bento" id="grid"></div></section>
+<section id="contact" class="r">
+<h2 data-en="Let's talk">Échangeons</h2>
+<p>Antananarivo, Madagascar</p>
+<div class="cta"><button class="btn" data-copy="tsiarojb04@gmail.com">tsiarojb04@gmail.com ⧉</button><button class="btn" data-copy="03 89 71 99 05">03 89 71 99 05 ⧉</button></div>
+<form id="form">
+<label><span data-en="Subject">Objet</span><select name="s"><option data-en="Internship offer">Proposition de stage</option><option data-en="Freelance project">Projet freelance</option><option data-en="Getting in touch">Prise de contact</option></select></label>
+<label><span data-en="Name">Nom</span><input name="n" required minlength="2" autocomplete="name"></label>
+<label>Email<input name="e" type="email" required autocomplete="email"></label>
+<label>Message<textarea name="m" rows="5" required minlength="10"></textarea></label>
+<button class="btn main" data-en="Open in my mail app">Ouvrir dans ma messagerie</button>
+</form>
+</section>
+</main>
+<footer>© 2026 RALAMBOMANANA Nambiniavo Tsiaro</footer>
+<button id="top" aria-label="Retour en haut">↑</button>
+<div id="toast" role="status"></div>
+<dialog id="modal" aria-label="Détail"><form method="dialog"><button aria-label="Fermer">✕</button></form><div id="body"></div></dialog>
+<script src="js/main.js" defer></script>
+</body>
+</html>

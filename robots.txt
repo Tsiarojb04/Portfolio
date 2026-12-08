@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: sitemap.xml
+<!-- [À COMPLÉTER] Remplacer par l'URL absolue du sitemap une fois le site déployé (ex. https://username.github.io/portfolio/sitemap.xml). -->
