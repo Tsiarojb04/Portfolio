@@ -1,0 +1,111 @@
+{
+  "_readme": "Textes détaillés conservés à la main. Clé = nom du dépôt GitHub en minuscules. `aliases` accepte les variantes de nom. Si `stack` est vide, il est déduit du langage et des topics GitHub. `order` fixe l'ordre d'affichage.",
+  "smartstage": {
+    "order": 1,
+    "c": 1,
+    "aliases": ["smartstage-2035", "smart-stage", "smart-stage-2035"],
+    "title": ["SmartStage 2035 (2024)", "SmartStage 2035 (2024)"],
+    "stack": "Node.js, Express, MySQL",
+    "d": ["Plateforme de recommandation de stages (projet transversal universitaire).", "Internship recommendation platform (university project)."],
+    "a": ["API Express, 10 tables normalisées, authentification JWT + bcrypt, accès par rôle étudiant / entreprise / admin.", "Express API, 10 normalised tables, JWT + bcrypt authentication, student / company / admin role access."],
+    "f": ["Similarité cosinus, MaxHeap, KNN et KMP ; 17 pages, thèmes clair/sombre, interface français/malagasy.", "Cosine similarity, MaxHeap, KNN and KMP; 17 pages, light/dark themes, French/Malagasy interface."],
+    "x": ["Croiser les profils étudiants avec les offres de stage : matching par similarité cosinus, MaxHeap, KNN et KMP sur 17 pages FR/MG, avec une authentification JWT + bcrypt pour trois rôles.", "Match student profiles with internship offers: cosine similarity, MaxHeap, KNN and KMP matching over 17 FR/MG pages, with JWT + bcrypt authentication for three roles."],
+    "r": ["Conception et implémentation de l'API Express, du schéma de 10 tables normalisées, de l'authentification multi-rôles et de l'interface (17 pages, thèmes clair/sombre, FR/MG).", "Designed and implemented the Express API, the 10 normalised tables schema, multi-role authentication and the interface (17 pages, light/dark themes, FR/MG)."]
+  },
+  "tournament-manager": {
+    "order": 2,
+    "c": 1,
+    "aliases": ["gestion-tournois", "tournois", "tournament"],
+    "title": ["Gestion de tournois sportifs", "Sports tournament manager"],
+    "stack": "Spring Boot, Thymeleaf, Spring Security",
+    "d": ["Organisation de tournois, des équipes au classement.", "Tournament organisation, from teams to standings."],
+    "a": ["Application Spring Boot, vues Thymeleaf, accès protégé par Spring Security.", "Spring Boot app, Thymeleaf views, Spring Security access control."],
+    "f": ["Équipes, matchs générés (championnat, élimination directe), scores, classements, arbre, tableau de bord.", "Teams, generated matches (league, knockout), scores, standings, bracket, dashboard."],
+    "x": ["Générer automatiquement les matchs d'un championnat et d'une élimination directe, puis recalculer classements et arbre après chaque score saisi, dans une application unique.", "Generate league and knockout matches automatically, then recompute standings and bracket after each score entry, in one application."],
+    "r": ["Modélisation des équipes et des matchs, génération des calendriers, saisie des scores, classements automatiques, arbre d'élimination et tableau de bord administrateur protégé par Spring Security.", "Data model for teams and matches, schedule generation, score entry, automatic standings, knockout bracket and an administrator dashboard protected by Spring Security."]
+  },
+  "blocknote": {
+    "order": 3,
+    "c": 2,
+    "aliases": ["block-note"],
+    "title": ["BlockNote, notes synchronisées", "BlockNote, synced notes"],
+    "stack": "Android (Java), SQLite, Laravel / Django",
+    "d": ["Prise de notes mobile par catégories.", "Mobile note-taking by category."],
+    "a": ["Base SQLite locale et API backend pour la synchronisation.", "Local SQLite database and a backend API for synchronisation."],
+    "f": ["Mode hors-ligne et synchronisation avec l'API backend.", "Offline mode and synchronisation with the backend API."],
+    "x": ["Garder les notes utilisables sans réseau, puis les synchroniser avec l'API backend sans perte de données.", "Keep notes usable without a network, then synchronise them with the backend API without data loss."],
+    "r": ["Application Android en Java : écrans de notes par catégorie, base SQLite locale et synchronisation avec l'API Laravel/Django.", "Android app in Java: note screens by category, local SQLite database and synchronisation with the Laravel/Django API."]
+  },
+  "projet-gold": {
+    "order": 4,
+    "c": 3,
+    "aliases": ["pipeline-etl", "etl-data-warehouse", "etl", "gold"],
+    "title": ["Pipeline ETL / Data Warehouse", "ETL pipeline / Data Warehouse"],
+    "stack": "Python, PostgreSQL, Docker",
+    "d": ["Consolidation de données dans un entrepôt unifié.", "Data consolidation into a unified warehouse."],
+    "a": ["Architecture médaillon bronze / silver / gold, services isolés avec Docker Compose.", "Bronze / silver / gold medallion architecture, services isolated with Docker Compose."],
+    "f": ["Collecte, nettoyage, déduplication et consolidation des données.", "Data collection, cleaning, deduplication and consolidation."],
+    "x": ["Dédupliquer et consolider des sources hétérogènes dans un entrepôt unique, avec des services isolés et reproductibles.", "Deduplicate and consolidate heterogeneous sources into a single warehouse, with isolated and reproducible services."],
+    "r": ["Collecte, nettoyage, déduplication et consolidation ; couches bronze / silver / gold orchestrées avec Docker Compose (Python, PostgreSQL).", "Collection, cleaning, deduplication and consolidation; bronze / silver / gold layers orchestrated with Docker Compose (Python, PostgreSQL)."]
+  },
+  "agrisaas": {
+    "order": 5,
+    "c": 1,
+    "aliases": ["agri-saas"],
+    "title": ["AgriSaaS", "AgriSaaS"],
+    "stack": "Laravel",
+    "d": ["Plateforme SaaS agricole.", "Agricultural SaaS platform."],
+    "a": ["Application Laravel : authentification, tableau de bord et pages métier.", "Laravel application: authentication, dashboard and business pages."],
+    "f": ["Pages de connexion et tableau de bord responsives.", "Responsive login pages and dashboard."],
+    "x": ["Corriger le flux d'authentification : après connexion, l'utilisateur n'arrivait pas sur le bon écran.", "Fix the authentication flow: after login, the user did not land on the correct screen."],
+    "r": ["Correction des redirections après connexion et refonte UI/UX responsive des pages de connexion et du tableau de bord.", "Fixed post-login redirects and rebuilt the responsive UI/UX of the login pages and the dashboard."]
+  },
+  "garazy": {
+    "order": 6,
+    "c": 1,
+    "aliases": ["gestion-parking", "parking"],
+    "title": ["Gestion de parking", "Parking management"],
+    "stack": "Spring Boot, Thymeleaf",
+    "d": ["Refonte UI/UX d'une application existante.", "UI/UX redesign of an existing application."],
+    "a": ["Application Spring Boot avec vues Thymeleaf.", "Spring Boot application with Thymeleaf views."],
+    "f": ["Tableau de bord, listes, formulaires, mode clair/sombre.", "Dashboard, lists, forms, light/dark mode."],
+    "x": ["Moderniser l'interface complète sans modifier la logique métier existante.", "Modernise the whole interface without changing the existing business logic."],
+    "r": ["Refonte UI/UX : tableau de bord, listes et formulaires, avec mode clair/sombre, sans modification de la logique métier.", "UI/UX redesign: dashboard, lists and forms, with light/dark mode, without changing the business logic."]
+  },
+  "gestion-etudiants": {
+    "order": 7,
+    "c": 2,
+    "aliases": ["gestion-des-etudiants", "student-management"],
+    "title": ["Gestion des étudiants", "Student management"],
+    "stack": "Android, Java, SQLite",
+    "d": ["Application mobile CRUD.", "Mobile CRUD application."],
+    "a": ["Java et base SQLite locale.", "Java with a local SQLite database."],
+    "f": ["Ajout, modification, suppression, recherche instantanée par nom ou prénom.", "Add, edit, delete, instant search by name."],
+    "x": ["Offrir un CRUD complet avec une recherche instantanée sur une base SQLite embarquée.", "Provide a complete CRUD with instant search on an embedded SQLite database."],
+    "r": ["Application Android en Java : écrans d'ajout, de modification et de suppression, et recherche par nom ou prénom sur SQLite.", "Android app in Java: add, edit and delete screens, and search by first or last name on SQLite."]
+  },
+  "prixmada": {
+    "order": 8,
+    "c": 4,
+    "aliases": ["hackathon-prixmada", "prix-mada"],
+    "title": ["Hackathon PrixMada", "PrixMada hackathon"],
+    "stack": ["Méthode agile", "Agile method"],
+    "d": ["Comparaison de prix indicatifs par quartier.", "Indicative price comparison by neighbourhood."],
+    "a": ["Cadrage produit en méthode agile : personas, user stories et backlog.", "Product framing with agile methods: personas, user stories and backlog."],
+    "f": ["Personas, user stories, backlog, rapport et pitch final.", "Personas, user stories, backlog, report and final pitch."],
+    "x": ["Cadrer un produit utile et livrer un pitch clair avec une équipe, en méthode agile.", "Frame a useful product and deliver a clear pitch with a team, using agile methods."],
+    "r": ["Responsable Vision/Produit et rapporteur principal : personas, user stories, backlog, rapport et pitch.", "Vision/Product lead and main rapporteur: personas, user stories, backlog, report and pitch."]
+  },
+  "agri-tech-innovation": {
+    "order": 9,
+    "c": 4,
+    "aliases": ["agritech", "agri-tech", "agri-tech-innovation-sarl"],
+    "title": ["AGRI-TECH INNOVATION SARL", "AGRI-TECH INNOVATION SARL"],
+    "stack": "SaaS",
+    "d": ["Projet universitaire de société de gestion agricole.", "University company project for farm management."],
+    "a": ["Projet de SaaS agricole : traçabilité des récoltes et conseil agronomique.", "Agricultural SaaS project: crop traceability and agronomic advice."],
+    "f": ["Note de projet et statuts juridiques rédigés selon le modèle EDBM.", "Project brief and articles of association written with the EDBM template."],
+    "x": ["Structurer un dossier de société complet et conforme au modèle EDBM.", "Structure a complete company file that follows the EDBM template."],
+    "r": ["Rédaction de la note de projet et des statuts de la SARL selon le modèle EDBM.", "Wrote the project brief and the articles of association of the SARL with the EDBM template."]
+  }
+}

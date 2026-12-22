@@ -1,0 +1,222 @@
+{
+  "generatedAt": "2026-12-22T04:30:16.630Z",
+  "source": "https://api.github.com/users/tsiarojb04/repos",
+  "count": 5,
+  "projects": [
+    {
+      "repo": "autosuivi",
+      "name": "AutoSuivi",
+      "htmlUrl": "https://github.com/Tsiarojb04/AutoSuivi",
+      "homepage": "",
+      "stack": "TypeScript",
+      "updatedAt": "2026-12-15T05:27:23Z",
+      "c": 1,
+      "order": 99,
+      "t": [
+        "AutoSuivi",
+        "AutoSuivi"
+      ],
+      "d": [
+        "Plateforme de suivi d'entretien d'une voiture",
+        "Plateforme de suivi d'entretien d'une voiture"
+      ],
+      "a": [
+        "TypeScript",
+        "TypeScript"
+      ],
+      "f": [
+        "Fonctionnalités documentées dans le dépôt.",
+        "Features are documented in the repository."
+      ],
+      "x": [
+        "Défi et solutions décrits dans le dépôt et son historique de commits.",
+        "Challenge and solutions are described in the repository and its commit history."
+      ],
+      "r": [
+        "Développement du projet, du dépôt public au code source.",
+        "Project development, from the public repository to the source code."
+      ],
+      "l": [
+        {
+          "t": [
+            "Code source",
+            "Source code"
+          ],
+          "u": "https://github.com/Tsiarojb04/AutoSuivi"
+        }
+      ]
+    },
+    {
+      "repo": "portfolio",
+      "name": "Portfolio",
+      "htmlUrl": "https://github.com/Tsiarojb04/Portfolio",
+      "homepage": "",
+      "stack": "JavaScript",
+      "updatedAt": "2026-12-08T07:04:11Z",
+      "c": 1,
+      "order": 99,
+      "t": [
+        "Portfolio",
+        "Portfolio"
+      ],
+      "d": [
+        "Mon portfolio",
+        "Mon portfolio"
+      ],
+      "a": [
+        "JavaScript",
+        "JavaScript"
+      ],
+      "f": [
+        "Fonctionnalités documentées dans le dépôt.",
+        "Features are documented in the repository."
+      ],
+      "x": [
+        "Défi et solutions décrits dans le dépôt et son historique de commits.",
+        "Challenge and solutions are described in the repository and its commit history."
+      ],
+      "r": [
+        "Développement du projet, du dépôt public au code source.",
+        "Project development, from the public repository to the source code."
+      ],
+      "l": [
+        {
+          "t": [
+            "Code source",
+            "Source code"
+          ],
+          "u": "https://github.com/Tsiarojb04/Portfolio"
+        }
+      ]
+    },
+    {
+      "repo": "multipolicevoleurs",
+      "name": "MultiPoliceVoleurs",
+      "htmlUrl": "https://github.com/Tsiarojb04/MultiPoliceVoleurs",
+      "homepage": "",
+      "stack": "Python",
+      "updatedAt": "2026-11-24T07:52:20Z",
+      "c": 1,
+      "order": 99,
+      "t": [
+        "MultiPoliceVoleurs",
+        "MultiPoliceVoleurs"
+      ],
+      "d": [
+        "Multiplayer seulement",
+        "Multiplayer seulement"
+      ],
+      "a": [
+        "Python",
+        "Python"
+      ],
+      "f": [
+        "Fonctionnalités documentées dans le dépôt.",
+        "Features are documented in the repository."
+      ],
+      "x": [
+        "Défi et solutions décrits dans le dépôt et son historique de commits.",
+        "Challenge and solutions are described in the repository and its commit history."
+      ],
+      "r": [
+        "Développement du projet, du dépôt public au code source.",
+        "Project development, from the public repository to the source code."
+      ],
+      "l": [
+        {
+          "t": [
+            "Code source",
+            "Source code"
+          ],
+          "u": "https://github.com/Tsiarojb04/MultiPoliceVoleurs"
+        }
+      ]
+    },
+    {
+      "repo": "policevoleur",
+      "name": "PoliceVoleur",
+      "htmlUrl": "https://github.com/Tsiarojb04/PoliceVoleur",
+      "homepage": "",
+      "stack": "Python",
+      "updatedAt": "2026-11-23T05:22:42Z",
+      "c": 1,
+      "order": 99,
+      "t": [
+        "PoliceVoleur",
+        "PoliceVoleur"
+      ],
+      "d": [
+        "Jeu de chasse",
+        "Jeu de chasse"
+      ],
+      "a": [
+        "Python",
+        "Python"
+      ],
+      "f": [
+        "Fonctionnalités documentées dans le dépôt.",
+        "Features are documented in the repository."
+      ],
+      "x": [
+        "Défi et solutions décrits dans le dépôt et son historique de commits.",
+        "Challenge and solutions are described in the repository and its commit history."
+      ],
+      "r": [
+        "Développement du projet, du dépôt public au code source.",
+        "Project development, from the public repository to the source code."
+      ],
+      "l": [
+        {
+          "t": [
+            "Code source",
+            "Source code"
+          ],
+          "u": "https://github.com/Tsiarojb04/PoliceVoleur"
+        }
+      ]
+    },
+    {
+      "repo": "smartstagefinalversion",
+      "name": "SmartStageFinalVersion",
+      "htmlUrl": "https://github.com/Tsiarojb04/SmartStageFinalVersion",
+      "homepage": "",
+      "stack": "Code source sur GitHub",
+      "updatedAt": "2026-06-01T05:42:42Z",
+      "c": 1,
+      "order": 99,
+      "t": [
+        "SmartStageFinalVersion",
+        "SmartStageFinalVersion"
+      ],
+      "d": [
+        "Version Final",
+        "Version Final"
+      ],
+      "a": [
+        "Code source sur GitHub",
+        "Code source sur GitHub"
+      ],
+      "f": [
+        "Fonctionnalités documentées dans le dépôt.",
+        "Features are documented in the repository."
+      ],
+      "x": [
+        "Défi et solutions décrits dans le dépôt et son historique de commits.",
+        "Challenge and solutions are described in the repository and its commit history."
+      ],
+      "r": [
+        "Développement du projet, du dépôt public au code source.",
+        "Project development, from the public repository to the source code."
+      ],
+      "l": [
+        {
+          "t": [
+            "Code source",
+            "Source code"
+          ],
+          "u": "https://github.com/Tsiarojb04/SmartStageFinalVersion"
+        }
+      ]
+    }
+  ]
+}
