@@ -80,10 +80,11 @@ function render() {
   $('#skills').innerHTML = SK.map(([h,v]) => `<div class="card"><h3>${tr(h)}</h3><p>${tr(v)}</p></div>`).join('') +
     `<div class="card"><h3>${['Langues','Languages'][L]}</h3>${LANGS.map(([n,l,v]) => `<label>${tr(n)} : ${tr(l)}<meter max="3" value="${v}"></meter></label>`).join('')}</div>`;
   projects();
+  if (typeof updateExplorer === 'function') updateExplorer();
 }
 const setTheme = () => { const d = document.documentElement.dataset; d.theme = d.theme === 'dark' ? 'light' : 'dark'; save('theme', d.theme); };
 const preview = () => show('<h2>CV</h2><iframe src="CV_RALAMBOMANANA_Tsiaro.pdf" title="CV"></iframe><a class="btn" href="CV_RALAMBOMANANA_Tsiaro.pdf" download>PDF ↓</a>');
-const go = id => { modal.close(); $(id).scrollIntoView(); };
+const go = id => { modal.close(); setStation(id.replace('#', ''), {push: true, focus: true}); };
 
 // Palette de commandes
 function palette() {
@@ -114,7 +115,7 @@ $('#theme').onclick = setTheme;
 $('#lang').onclick = () => { L = 1 - L; save('lang', L ? 'en' : 'fr'); render(); };
 $('#cmd').onclick = palette;
 $('#preview').onclick = preview;
-$('#top').onclick = () => scrollTo({top:0});
+$('#top').onclick = () => setStation('accueil', {push: true, focus: true});
 modal.onclick = e => { if (e.target === modal) modal.close(); };
 document.addEventListener('keydown', e => {
   if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); palette(); }
@@ -141,4 +142,4 @@ const onScroll = () => {
 addEventListener('scroll', onScroll, {passive:true});
 const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); }), {threshold:0});
 $$('.r').forEach(s => io.observe(s));
-render(); onScroll(); sync();
+render(); sync();

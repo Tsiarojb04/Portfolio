@@ -22,7 +22,9 @@
 <button id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu">☰</button>
 </header>
 <main id="contenu">
-<section id="accueil" class="hero">
+<div id="stage">
+<section id="accueil" class="hero station">
+<p class="mark" data-en="<span aria-hidden='true'>01</span> Home"><span aria-hidden="true">01</span> Accueil</p>
 <div>
 <p class="badge" data-en="Available for a 6-month internship from December 2026">Disponible pour un stage de 6 mois à partir de décembre 2026</p>
 <h1><span>RALAMBOMANANA</span> Nambiniavo Tsiaro</h1>
@@ -31,7 +33,8 @@
 </div>
 <figure><div class="ring"><img src="assets/photo.jpg" alt="Portrait de Tsiaro" width="360" height="450"></div><figcaption>L3 SIO, ESMIA Innovation</figcaption></figure>
 </section>
-<section id="profil" class="r">
+<section id="profil" class="station">
+<p class="mark" data-en="<span aria-hidden='true'>02</span> Education"><span aria-hidden="true">02</span> Formation</p>
 <h2 data-en="Profile and education">Profil et formation</h2>
 <p data-en="Software Engineering student looking to strengthen my web and mobile skills. Rigorous and curious, I can help design reliable, complete applications, from backend to interface.">Étudiant en L3 SIO (option Génie Logiciel), souhaitant renforcer ses compétences en développement web et mobile. Rigoureux et curieux, capable de contribuer à la conception et à la fiabilité d'applications complètes, du backend à l'interface.</p>
 <ol class="time">
@@ -42,9 +45,16 @@
 <li data-en="2024: Baccalauréat">2024 : Baccalauréat</li>
 </ol>
 </section>
-<section id="competences" class="r"><h2 data-en="Skills">Compétences</h2><div class="bento" id="skills"></div></section>
-<section id="projets" class="r"><h2 data-en="Projects">Projets</h2><div id="filters" class="cta"></div><p id="count" aria-live="polite"></p><div class="bento" id="grid"></div></section>
-<section id="contact" class="r">
+<section id="competences" class="station">
+<p class="mark" data-en="<span aria-hidden='true'>03</span> Skills"><span aria-hidden="true">03</span> Compétences</p>
+<h2 data-en="Skills">Compétences</h2><div class="bento" id="skills"></div>
+</section>
+<section id="projets" class="station">
+<p class="mark" data-en="<span aria-hidden='true'>04</span> Projects"><span aria-hidden="true">04</span> Projets</p>
+<h2 data-en="Projects">Projets</h2><div id="filters" class="cta"></div><p id="count" aria-live="polite"></p><div class="bento" id="grid"></div>
+</section>
+<section id="contact" class="station">
+<p class="mark" data-en="<span aria-hidden='true'>05</span> Contact"><span aria-hidden="true">05</span> Contact</p>
 <h2 data-en="Let's talk">Échangeons</h2>
 <p>Antananarivo, Madagascar</p>
 <div class="cta"><button class="btn" data-copy="tsiarojb04@gmail.com">tsiarojb04@gmail.com ⧉</button></div>
@@ -55,12 +65,35 @@
 <label>Message<textarea name="m" rows="5" required minlength="10"></textarea></label>
 <button class="btn main" data-en="Open in my mail app">Ouvrir dans ma messagerie</button>
 </form>
-</section>
-</main>
 <footer>© 2026 RALAMBOMANANA Nambiniavo Tsiaro</footer>
+</section>
+</div>
+</main>
+<div id="explore" role="group" aria-label="Explorer les sections" data-en-aria="Explore the sections">
+<p id="here" aria-live="polite">Accueil</p>
+<div class="dpad">
+<button type="button" data-dir="left" aria-label="Aller à gauche" data-en-aria="Go left">←</button>
+<button type="button" data-dir="up" aria-label="Aller en haut" data-en-aria="Go up">↑</button>
+<button type="button" data-dir="down" aria-label="Aller en bas" data-en-aria="Go down">↓</button>
+<button type="button" data-dir="right" aria-label="Aller à droite" data-en-aria="Go right">→</button>
+</div>
+<button type="button" id="mapbtn" aria-expanded="false" aria-controls="minimap" data-en="Map">Carte</button>
+</div>
+<button type="button" id="drag" aria-label="Glisser pour changer de section" data-en="⠿ Drag" data-en-aria="Drag to change section">⠿ Glisser</button>
+<div id="minimap" hidden aria-label="Carte des sections" data-en-aria="Section map">
+<div class="mm-grid">
+<button type="button" data-station="profil" data-en="Profile and education">Profil et formation</button>
+<button type="button" data-station="competences" data-en="Skills">Compétences</button>
+<button type="button" data-station="accueil" data-en="Home">Accueil</button>
+<button type="button" data-station="projets" data-en="Projects">Projets</button>
+<button type="button" data-station="contact" data-en="Contact">Contact</button>
+</div>
+<p class="mm-hint" data-en="Select a station to move there.">Sélectionnez une station pour s'y rendre.</p>
+</div>
 <button id="top" aria-label="Retour en haut">↑</button>
 <div id="toast" role="status"></div>
 <dialog id="modal" aria-label="Détail"><form method="dialog"><button aria-label="Fermer">✕</button></form><div id="body"></div></dialog>
 <script src="js/main.js" defer></script>
+<script src="js/map.js" defer></script>
 </body>
 </html>
